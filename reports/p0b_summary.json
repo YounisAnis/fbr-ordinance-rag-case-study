@@ -1,0 +1,101 @@
+{
+  "stage": "P0-b  structural parser",
+  "pdf": "/tmp/fbr/repo/fbr-ordinance-rag-case-study/data/income_tax_ordinance_2001.pdf",
+  "tier2_structure": {
+    "sections_detected": 369,
+    "duplicate_section_numbers": [],
+    "sections_out_of_order": [],
+    "verified_omitted_sections_wrongly_present": [],
+    "sections_outside_chapter_body": [],
+    "chapters_found": 13,
+    "chapters_missing": [],
+    "chapter_start_page_mismatch": {},
+    "schedules_found": 15,
+    "schedules_missing": [],
+    "schedule_start_page_mismatch": {},
+    "parts_found": 64,
+    "divisions_found": 52,
+    "chapter_body_pages_without_a_section": [],
+    "units_per_region": {
+      "Chapter I - Preliminary": 3,
+      "Chapter II - Charge of Tax": 16,
+      "Chapter III - Tax on Taxable Income": 73,
+      "Chapter IV - Common Rules": 15,
+      "Chapter V - Provisions Governing Persons": 22,
+      "Chapter VI - Special Industries": 12,
+      "Chapter VII - International": 9,
+      "Chapter VIII - Anti-Avoidance": 8,
+      "Chapter IX - Minimum Tax": 2,
+      "Chapter X - Procedure": 137,
+      "Chapter XI - Administration": 45,
+      "Chapter XII - Transitional Advance Tax Provisions": 17,
+      "Chapter XIII - Miscellaneous": 10,
+      "Second Schedule": 211,
+      "Fourth Schedule": 9,
+      "Fifth Schedule": 13,
+      "Sixth Schedule": 38,
+      "Seventh Schedule": 14,
+      "Eighth Schedule": 8,
+      "Ninth Schedule": 28,
+      "Tenth Schedule": 11,
+      "Eleventh Schedule": 10,
+      "Thirteenth Schedule": 65,
+      "Fourteenth Schedule": 9
+    },
+    "schedule_units_non_ascending": [],
+    "units_demoted_as_nested": 1,
+    "header_conflict_pages": 25,
+    "passed": true
+  },
+  "totals": {
+    "chapters": 13,
+    "parts": 64,
+    "divisions": 52,
+    "schedules": 15,
+    "sections": 369,
+    "schedule_units": 416,
+    "units_total": 785
+  },
+  "schedule_marker_indent": {
+    "First": null,
+    "Second": 72.0,
+    "Third": null,
+    "Fourth": 72.0,
+    "Fifth": 72.0,
+    "Sixth": 72.0,
+    "Seventh": 72.0,
+    "Eighth": 72.0,
+    "Ninth": 99.0,
+    "Tenth": 72.0,
+    "Eleventh": 72.0,
+    "Twelfth": null,
+    "Thirteenth": 81.9,
+    "Fourteenth": 54.0,
+    "Fifteenth": null
+  },
+  "demoted_units": [
+    {
+      "region": "Second Schedule",
+      "part": "I",
+      "number": "3",
+      "pdf_page": 564,
+      "after": "56",
+      "reason": "number does not ascend within its Part; treated as a nested sub-unit",
+      "raw": "(3) If during service, a judge dies, exemption from tax in respect of"
+    }
+  ],
+  "header_conflict_ranges": [
+    {
+      "page_start": 169,
+      "page_end": 187,
+      "header_says": "Chapter VII – International",
+      "structure_map_says": "Chapter VI - Special Industries"
+    },
+    {
+      "page_start": 762,
+      "page_end": 767,
+      "header_says": "Eleventh  Schedule",
+      "structure_map_says": "Tenth Schedule"
+    }
+  ]
+}

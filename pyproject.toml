@@ -1,0 +1,23 @@
+[project]
+name = "fbr-ingest"
+version = "1.0.0"
+description = "Phase-1 structural ingestion for the Income Tax Ordinance 2001 - a case study in why legal PDFs resist naive RAG"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "ISC", "C4", "RET"]
+
+[tool.ruff.lint.per-file-ignores]
+"notebooks/*.ipynb" = ["E741", "E501", "E402", "F401", "E701"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Put the repository root on sys.path so `pytest` works the same as
+# `python -m pytest`. Without this, the bare `pytest` console script cannot
+# import `fbr_ingest` unless the package has been pip-installed first.
+pythonpath = ["."]

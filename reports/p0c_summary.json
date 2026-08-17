@@ -1,0 +1,125 @@
+{
+  "stage": "P0-c  table extractor",
+  "pdf": "/tmp/fbr/phase1_ingestion/income_tax_ordinance_2001.pdf",
+  "tier3_tables": {
+    "tables_found_total": 205,
+    "nested_duplicates_dropped": 5,
+    "tables_after_dedupe": 200,
+    "live": 117,
+    "footnote": 83,
+    "straddling": 0,
+    "live_including_dropped_duplicates": 121,
+    "footnote_including_dropped_duplicates": 84,
+    "live_clean": 94,
+    "live_review": 23,
+    "review_pages": [
+      227,
+      228,
+      383,
+      385,
+      389,
+      391,
+      393,
+      495,
+      498,
+      511,
+      512,
+      516,
+      518,
+      650,
+      651,
+      734,
+      737,
+      773,
+      802
+    ],
+    "ragged_column_counts": [],
+    "empty_markdown_for_clean_tables": [],
+    "cells_lost_in_markdown": [],
+    "multipage_groups": {
+      "3": [
+        379,
+        381,
+        383,
+        385,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394
+      ],
+      "5": [
+        492,
+        493
+      ],
+      "11": [
+        507,
+        508
+      ],
+      "20": [
+        515,
+        516
+      ],
+      "40": [
+        567,
+        568
+      ],
+      "41": [
+        577,
+        578,
+        579
+      ],
+      "47": [
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649
+      ],
+      "52": [
+        733,
+        734
+      ],
+      "53": [
+        737,
+        738
+      ],
+      "61": [
+        774,
+        775,
+        776,
+        777
+      ],
+      "63": [
+        778,
+        779,
+        780,
+        781,
+        782,
+        783,
+        784,
+        785,
+        786,
+        787,
+        788,
+        789,
+        790,
+        791,
+        792,
+        793,
+        794
+      ],
+      "71": [
+        801,
+        802
+      ]
+    },
+    "largest_group_pages": 17,
+    "passed": true
+  }
+}
